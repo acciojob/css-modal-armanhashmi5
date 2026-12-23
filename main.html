@@ -8,13 +8,15 @@
 
 <body>
 	<!-- the entire body must be written by student -->
-	<button id="openModal">Open Modal</button>
+	<input type="checkbox" id="modal-toggle" class="modal-toggle">
+  <label for="modal-toggle" id="openModal">Open Modal</label>
 
   <div class="modal" id="modal">
+    <label for="modal-toggle" class="modal-backdrop" aria-hidden="true"></label>
     <div class="modal-content">
       <div class="modal-header">
         <h2>Modal Header</h2>
-        <button class="close-modal" type="button" aria-label="Close modal">&times;</button>
+        <label for="modal-toggle" class="close-modal" aria-label="Close modal">&times;</label>
       </div>
       <div class="modal-body">
         <p>Modal Body Content</p>
